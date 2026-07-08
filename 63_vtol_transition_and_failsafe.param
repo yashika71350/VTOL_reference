@@ -1,0 +1,21 @@
+# VTOL transition, RTL and failsafe behaviour - review every value against your own flight tests.
+# See ArduPilot's QuadPlane RTL/transition documentation and the Skyhunter RTL/VTOL reference notes
+# for the interaction between NAV command type, Q_OPTIONS bit 4 (spiral in VTOL_LAND) and Q_TRANS_FAIL.
+Q_TRANSITION_MS,5000  # forward transition duration
+Q_TRAN_PIT_MAX,3  # max pitch during back transition (deg)
+Q_TRANS_DECEL,2.0  # deceleration used to judge transition completion (m/s/s)
+Q_TRANS_FAIL,0  # seconds; 0 disables the transition-failure safety action - strongly consider setting this
+Q_TRANS_FAIL_ACT,0  # action on transition failure: 0=RTL, 1=QLAND
+Q_BACKTRANS_MS,3000
+Q_RTL_MODE,0  # 0=fixed-wing approach then VTOL land, 1=VTOL RTL all the way home
+Q_RTL_ALT,15  # VTOL RTL/QRTL loiter altitude (m)
+Q_RTL_ALT_MIN,10  # minimum altitude QuadPlane will VTOL RTL from
+Q_ASSIST_SPEED,0  # airspeed below which fixed-wing assistance from VTOL motors kicks in - set once airspeed sensor is calibrated
+Q_ASSIST_ANGLE,30  # attitude error (deg) that triggers assistance
+Q_ASSIST_ALT,0  # altitude below which assistance is forced regardless of speed/angle
+Q_OPTIONS,0  # bitmask - review bit 4 (spiral approach in VTOL_LAND) against your VTOL_LAND geometry
+Q_LAND_FINAL_ALT,6  # altitude to switch to final descent rate
+Q_LAND_FINAL_SPD,0.5  # final descent rate (m/s)
+Q_LAND_ICE_CUT,1
+BATT_FS_VOLTSRC,0  # confirm battery failsafe is enabled before first VTOL flight - see Q_TRANS_FAIL note above
+FS_GCS_ENABL,1  # enable GCS failsafe (was disabled in FT02 of the Skyhunter campaign - do not repeat that gap)

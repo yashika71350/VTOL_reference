@@ -1,0 +1,215 @@
+{
+    "Format version": 1,
+    "Components": {
+        "Flight Controller": {
+            "Product": {
+                "Manufacturer": "",
+                "Model": "",
+                "Version": "",
+                "URL": ""
+            },
+            "Firmware": {
+                "Type": "ArduPlane",
+                "Version": "4.6.3"
+            },
+            "Specifications": {
+                "MCU Series": "STM32F4xx"
+            },
+            "Notes": ""
+        },
+        "Frame": {
+            "Product": {
+                "Manufacturer": "",
+                "Model": "",
+                "Version": "",
+                "URL": ""
+            },
+            "Specifications": {
+                "TOW min Kg": 5,
+                "TOW max Kg": 7,
+                "Frame class": "QuadPlane (generic) - set Q_FRAME_CLASS/Q_FRAME_TYPE for your actual VTOL lift-motor layout"
+            },
+            "Notes": "Generic/frame-agnostic VTOL template. Set Q_FRAME_CLASS and Q_FRAME_TYPE in 19_vtol_frame_and_motors.param to match your airframe (e.g. Y6, Quad-X, Hexa)."
+        },
+        "Battery Monitor": {
+            "Product": {
+                "Manufacturer": "",
+                "Model": "",
+                "Version": "",
+                "URL": ""
+            },
+            "Firmware": {
+                "Type": "",
+                "Version": ""
+            },
+            "FC Connection": {
+                "Type": "Analog",
+                "Protocol": "Analog Voltage and Current"
+            },
+            "Notes": ""
+        },
+        "Battery": {
+            "Product": {
+                "Manufacturer": "",
+                "Model": "",
+                "Version": "",
+                "URL": ""
+            },
+            "Specifications": {
+                "Chemistry": "Lipo",
+                "Volt per cell max": 4.2,
+                "Volt per cell arm": 3.8833,
+                "Volt per cell low": 3.8,
+                "Volt per cell crit": 3.5,
+                "Volt per cell min": 3.2,
+                "Number of cells": 6,
+                "Capacity mAh": 3300
+            },
+            "Notes": "Shared between forward/pusher motor and VTOL lift motors unless a separate VTOL battery is used."
+        },
+        "ESC": {
+            "Product": {
+                "Manufacturer": "",
+                "Model": "",
+                "Version": "",
+                "URL": ""
+            },
+            "Firmware": {
+                "Type": "",
+                "Version": ""
+            },
+            "FC->ESC Connection": {
+                "Type": "Main Out",
+                "Protocol": "Normal"
+            },
+            "ESC->FC Telemetry": {
+                "Type": "None",
+                "Protocol": "None"
+            },
+            "Notes": "Forward/pusher motor ESC. See 20_esc.param (MOT_ prefix)."
+        },
+        "VTOL ESC": {
+            "Product": {
+                "Manufacturer": "",
+                "Model": "",
+                "Version": "",
+                "URL": ""
+            },
+            "Firmware": {
+                "Type": "",
+                "Version": ""
+            },
+            "FC->ESC Connection": {
+                "Type": "Main Out",
+                "Protocol": "Normal"
+            },
+            "ESC->FC Telemetry": {
+                "Type": "None",
+                "Protocol": "None"
+            },
+            "Notes": "VTOL lift-motor ESCs. See 20_vtol_esc.param (Q_M_ prefix). If MethodicConfigurator's component editor rejects this extra top-level key, fold these notes into 'ESC'/'Motors'/'Propellers' instead."
+        },
+        "Motors": {
+            "Product": {
+                "Manufacturer": "",
+                "Model": "",
+                "Version": "",
+                "URL": ""
+            },
+            "Specifications": {
+                "Poles": 14
+            },
+            "Notes": "Forward/pusher motor. VTOL lift motor pole count is set via Q_M_ params / motor test, not this field."
+        },
+        "Propellers": {
+            "Product": {
+                "Manufacturer": "",
+                "Model": "",
+                "Version": "",
+                "URL": ""
+            },
+            "Specifications": {
+                "Diameter_inches": 9
+            },
+            "Notes": "Forward/pusher propeller. VTOL lift propellers are typically a different size - record separately in your own BOM."
+        },
+        "GNSS Receiver": {
+            "Product": {
+                "Manufacturer": "",
+                "Model": "",
+                "Version": "",
+                "URL": ""
+            },
+            "Firmware": {
+                "Type": "",
+                "Version": ""
+            },
+            "FC Connection": {
+                "Type": "SERIAL3",
+                "Protocol": "AUTO"
+            },
+            "Notes": ""
+        },
+        "RC Controller": {
+            "Product": {
+                "Manufacturer": "",
+                "Model": "",
+                "Version": "",
+                "URL": ""
+            },
+            "Firmware": {
+                "Type": "",
+                "Version": ""
+            },
+            "Notes": ""
+        },
+        "RC Transmitter": {
+            "Product": {
+                "Manufacturer": "",
+                "Model": "",
+                "Version": "",
+                "URL": ""
+            },
+            "Firmware": {
+                "Type": "",
+                "Version": ""
+            },
+            "Notes": ""
+        },
+        "RC Receiver": {
+            "Product": {
+                "Manufacturer": "",
+                "Model": "",
+                "Version": "",
+                "URL": ""
+            },
+            "Firmware": {
+                "Type": "",
+                "Version": ""
+            },
+            "FC Connection": {
+                "Type": "SERIAL2",
+                "Protocol": "All"
+            },
+            "Notes": ""
+        },
+        "Telemetry": {
+            "Product": {
+                "Manufacturer": "",
+                "Model": "",
+                "Version": "",
+                "URL": ""
+            },
+            "Firmware": {
+                "Type": "",
+                "Version": ""
+            },
+            "FC Connection": {
+                "Type": "SERIAL4",
+                "Protocol": "MAVLink2"
+            },
+            "Notes": ""
+        }
+    },
+    "Program version": "4.1.0"
+}

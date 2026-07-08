@@ -1,0 +1,6 @@
+Q_ENABLE,1  # Enable QuadPlane VTOL functionality
+Q_FRAME_CLASS,0  # SET IN COMPONENT EDITOR: 1=Quad 2=Hexa 3=Octa 4=OctaQuad 5=Y6 10=Deca 12=DodecaHexa 14=Y4
+Q_FRAME_TYPE,0  # SET IN COMPONENT EDITOR: meaning depends on Q_FRAME_CLASS, e.g. for Y6: 10=Y6B (BF motors reversed), 11=Y6F (default)
+# SERVOx_FUNCTION assignments for the VTOL lift motors depend on Q_FRAME_CLASS/Q_FRAME_TYPE and are normally
+# auto-populated by Mission Planner's Motor Test / Quick Setup once the frame class+type above are correct.
+# Verify SERVOx_FUNCTION values (33=motor1 ... 44=motor12) against your physical motor layout before first spin-up.
