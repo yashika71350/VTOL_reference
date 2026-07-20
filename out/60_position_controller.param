@@ -1,0 +1,12 @@
+LOG_BITMASK,65535  # Add Navigation logging
+Q_LOIT_ACC_MAX,250
+Q_LOIT_BRK_ACCEL,50
+Q_LOIT_BRK_DELAY,1  # 0.3 s feels better
+Q_LOIT_BRK_JERK,250
+Q_P_VELXY_FF,0  # Q_P.VELXY.FF if you have flown a known heading - see NAV WebTool
+Q_WP_ACCEL,200  # high speed missions in auto
+Q_WP_ACCEL_C,0  # 2 * Q_WP_ACCEL so cornering is mostly controlled by Q_WP_RADIUS https://github.com/ArduPilot/ardupilot/pull/25928
+Q_WP_ACCEL_Z,100  # high speed missions in auto
+Q_WP_JERK,2  # high speed missions in auto
+Q_WP_SPEED,750  # reduced to 5 m/s
+Q_WP_SPEED_DN,100  # high speed missions in auto

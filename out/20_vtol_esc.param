@@ -1,0 +1,8 @@
+Q_M_PWM_MIN,1100  # VTOL lift motor ESC PWM range
+Q_M_PWM_MAX,2000
+Q_M_SPIN_ARM,0.1  # verify with motor test - VTOL lift motors reliably start spinning at this value
+Q_M_SPIN_MIN,0.11  # Q_M_SPIN_ARM + 0.03..0.05 headroom
+Q_M_SPIN_MAX,0.95  # Upper dead zone of the VTOL ESCs
+Q_M_THST_EXPO,0.77  # start at ArduCopter/QuadPlane default; refine using the ArduPilot Thrust Curve WebTool after first hover
+Q_M_BAT_VOLT_MAX,50.4  # 0 disables voltage-based thrust linearisation - set to pack max V once battery is defined in the component editor
+Q_M_BAT_VOLT_MIN,38.4  # 0 disables voltage-based thrust linearisation - set to pack min V once battery is defined in the component editor

@@ -1,0 +1,6 @@
+BRD_RTC_TZ_MIN,0  # UTC
+INS_ACCEL_FILTER,10
+INS_POS1_X,0.38
+INS_POS1_Y,0
+SCHED_LOOP_RATE,400
+SCR_ENABLE,1  # Use lua scripting for VTOL-Quicktune, MagFit automation and wind speed estimation automation

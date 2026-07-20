@@ -1,0 +1,4 @@
+RC_OPTIONS,0
+RC_PROTOCOLS,8  # Selected in the component editor
+RSSI_TYPE,2
+SERIAL2_PROTOCOL,28
