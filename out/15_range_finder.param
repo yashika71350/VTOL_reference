@@ -23,3 +23,9 @@ THR_MAX,100
 TRIM_ARSPD_CM,1450
 TRIM_PITCH_CD,300
 WP_RADIUS,31
+<<<<<<< HEAD
+=======
+
+# --- additional params folded in from p31.param full dump ---
+RNGFND_LND_ORNT,25  # from p31.param full dump, not in original template
+>>>>>>> bf9460d (updated params)

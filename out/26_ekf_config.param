@@ -1,2 +1,9 @@
 EK3_ACC_P_NSE,0.35  # higher value -> trust accelerometer less, compared to other sources
 EK3_ALT_M_NSE,3  # lower value -> trust baro more, compared to other sources
+<<<<<<< HEAD
+=======
+
+# --- additional params folded in from p31.param full dump ---
+AHRS_OPTIONS,0  # from p31.param full dump, not in original template
+EK3_OPTIONS,0  # from p31.param full dump, not in original template
+>>>>>>> bf9460d (updated params)

@@ -5,3 +5,11 @@ BARO1_WCF_FWD,0
 BARO1_WCF_LFT,0
 BARO1_WCF_RGT,0
 BARO1_WCF_UP,0
+<<<<<<< HEAD
+=======
+
+# --- additional params folded in from p31.param full dump ---
+BARO_FIELD_ELV,0  # from p31.param full dump, not in original template
+BARO2_WCF_ENABLE,0  # from p31.param full dump, not in original template
+BARO3_WCF_ENABLE,0  # from p31.param full dump, not in original template
+>>>>>>> bf9460d (updated params)

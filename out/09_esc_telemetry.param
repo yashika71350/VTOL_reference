@@ -1,3 +1,11 @@
 SERIAL5_BAUD,57
 SERIAL5_PROTOCOL,2
 SERVO_BLH_TRATE,0
+<<<<<<< HEAD
+=======
+
+# --- additional params folded in from p31.param full dump ---
+ESC_HW_ENABLE,1  # from p31.param full dump, not in original template
+ESC_HW_OFS,0  # from p31.param full dump, not in original template
+ESC_HW_POLES,21  # from p31.param full dump, not in original template
+>>>>>>> bf9460d (updated params)

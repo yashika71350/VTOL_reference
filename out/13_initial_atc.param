@@ -1,2 +1,60 @@
 INS_ACCEL_FILTER,10  # The default is 20Hz but that is too high in most situations
 INS_GYRO_FILTER,35  # Derived from vehicle component editor propeller size
+<<<<<<< HEAD
+=======
+
+# --- additional params folded in from p31.param full dump ---
+INS_ACC1_CALTEMP,58  # from p31.param full dump, not in original template
+INS_ACC2_CALTEMP,57.375  # from p31.param full dump, not in original template
+INS_ACC2_ID,3867938  # from p31.param full dump, not in original template
+INS_ACC2OFFS_X,0.02890289  # from p31.param full dump, not in original template
+INS_ACC2OFFS_Y,0.03896809  # from p31.param full dump, not in original template
+INS_ACC2OFFS_Z,-0.3308693  # from p31.param full dump, not in original template
+INS_ACC2SCAL_X,1  # from p31.param full dump, not in original template
+INS_ACC2SCAL_Y,1  # from p31.param full dump, not in original template
+INS_ACC2SCAL_Z,1  # from p31.param full dump, not in original template
+INS_ACC3_CALTEMP,-300  # from p31.param full dump, not in original template
+INS_ACC3_ID,0  # from p31.param full dump, not in original template
+INS_ACC3OFFS_X,0  # from p31.param full dump, not in original template
+INS_ACC3OFFS_Y,0  # from p31.param full dump, not in original template
+INS_ACC3OFFS_Z,0  # from p31.param full dump, not in original template
+INS_ACC3SCAL_X,0  # from p31.param full dump, not in original template
+INS_ACC3SCAL_Y,0  # from p31.param full dump, not in original template
+INS_ACC3SCAL_Z,0  # from p31.param full dump, not in original template
+INS_GYR1_CALTEMP,42  # from p31.param full dump, not in original template
+INS_GYR2_CALTEMP,41.40625  # from p31.param full dump, not in original template
+INS_GYR2_ID,3867938  # from p31.param full dump, not in original template
+INS_GYR2OFFS_X,0.001697252  # from p31.param full dump, not in original template
+INS_GYR2OFFS_Y,-0.01454231  # from p31.param full dump, not in original template
+INS_GYR2OFFS_Z,-0.001195553  # from p31.param full dump, not in original template
+INS_GYR3_CALTEMP,-300  # from p31.param full dump, not in original template
+INS_GYR3_ID,0  # from p31.param full dump, not in original template
+INS_GYR3OFFS_X,0  # from p31.param full dump, not in original template
+INS_GYR3OFFS_Y,0  # from p31.param full dump, not in original template
+INS_GYR3OFFS_Z,0  # from p31.param full dump, not in original template
+INS_HNTC2_ATT,20  # from p31.param full dump, not in original template
+INS_HNTC2_BW,20  # from p31.param full dump, not in original template
+INS_HNTC2_FM_RAT,1  # from p31.param full dump, not in original template
+INS_HNTC2_FREQ,40  # from p31.param full dump, not in original template
+INS_HNTC2_HMNCS,3  # from p31.param full dump, not in original template
+INS_HNTC2_MODE,3  # from p31.param full dump, not in original template
+INS_HNTC2_OPTS,6  # from p31.param full dump, not in original template
+INS_HNTC2_REF,1  # from p31.param full dump, not in original template
+INS_POS2_X,0.38  # from p31.param full dump, not in original template
+INS_POS2_Y,0  # from p31.param full dump, not in original template
+INS_POS2_Z,0  # from p31.param full dump, not in original template
+INS_POS3_X,0.38  # from p31.param full dump, not in original template
+INS_POS3_Y,0  # from p31.param full dump, not in original template
+INS_POS3_Z,0  # from p31.param full dump, not in original template
+INS_TCAL_OPTIONS,0  # from p31.param full dump, not in original template
+INS_USE2,1  # from p31.param full dump, not in original template
+INS_USE3,1  # from p31.param full dump, not in original template
+PTCH_RATE_D_FF,0  # from p31.param full dump, not in original template
+PTCH_RATE_NEF,0  # from p31.param full dump, not in original template
+PTCH_RATE_NTF,0  # from p31.param full dump, not in original template
+PTCH_RATE_PDMX,0  # from p31.param full dump, not in original template
+RLL_RATE_D_FF,0  # from p31.param full dump, not in original template
+RLL_RATE_NEF,0  # from p31.param full dump, not in original template
+RLL_RATE_NTF,0  # from p31.param full dump, not in original template
+RLL_RATE_PDMX,0  # from p31.param full dump, not in original template
+>>>>>>> bf9460d (updated params)

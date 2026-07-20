@@ -1,2 +1,8 @@
 ARMING_CHECK,0  # Perform all arming checks. If you have a problem fix its source. Do NOT change this
 FENCE_TYPE,4
+<<<<<<< HEAD
+=======
+
+# --- additional params folded in from p31.param full dump ---
+CHUTE_ENABLED,0  # from p31.param full dump, not in original template
+>>>>>>> bf9460d (updated params)

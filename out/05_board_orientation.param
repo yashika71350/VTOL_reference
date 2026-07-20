@@ -1,1 +1,7 @@
 AHRS_ORIENTATION,37
+<<<<<<< HEAD
+=======
+
+# --- additional params folded in from p31.param full dump ---
+COMPASS_DISBLMSK,32  # from p31.param full dump, not in original template
+>>>>>>> bf9460d (updated params)

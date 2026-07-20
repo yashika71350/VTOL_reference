@@ -19,3 +19,9 @@ Q_LAND_FINAL_SPD,0.5  # final descent rate (m/s)
 Q_LAND_ICE_CUT,1
 BATT_FS_VOLTSRC,1  # confirm battery failsafe is enabled before first VTOL flight - see Q_TRANS_FAIL note above
 FS_GCS_ENABL,0  # enable GCS failsafe (was disabled in FT02 of the Skyhunter campaign - do not repeat that gap)
+<<<<<<< HEAD
+=======
+
+# --- additional params folded in from p31.param full dump ---
+RTL_ALTITUDE,100  # from p31.param full dump, not in original template
+>>>>>>> bf9460d (updated params)

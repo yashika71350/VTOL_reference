@@ -5,3 +5,21 @@ GPS_POS1_Y,0
 GPS_POS1_Z,0
 GPS_TYPE,1  # Defined in component editor
 SERIAL3_PROTOCOL,2
+<<<<<<< HEAD
+=======
+
+# --- additional params folded in from p31.param full dump ---
+GPS_SBP_LOGMASK,-256  # from p31.param full dump, not in original template
+GPS1_CAN_NODEID,124  # from p31.param full dump, not in original template
+GPS1_CAN_OVRIDE,0  # from p31.param full dump, not in original template
+GPS1_COM_PORT,1  # from p31.param full dump, not in original template
+GPS1_DELAY_MS,0  # from p31.param full dump, not in original template
+GPS1_GNSS_MODE,0  # from p31.param full dump, not in original template
+GPS1_MB_TYPE,0  # from p31.param full dump, not in original template
+GPS1_POS_X,0  # from p31.param full dump, not in original template
+GPS1_POS_Y,0  # from p31.param full dump, not in original template
+GPS1_POS_Z,0  # from p31.param full dump, not in original template
+GPS1_RATE_MS,200  # from p31.param full dump, not in original template
+GPS1_TYPE,9  # from p31.param full dump, not in original template
+GPS2_TYPE,0  # from p31.param full dump, not in original template
+>>>>>>> bf9460d (updated params)

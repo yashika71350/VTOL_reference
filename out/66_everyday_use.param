@@ -4,3 +4,11 @@ LOG_BITMASK,65535  # 2:GPS,3:System Performance,4:Control Tuning,6:RC input,7:IM
 Q_RTL_ALT,15  # this is the QuadPlane equivalent of Copter's RTL_ALT - for going above trees, set at least 35 m (3500 cm)
 RTL_ALT,3500  # fixed-wing RTL altitude, keep aligned with Q_RTL_ALT
 RTL_CLIMB_MIN,0  # rising at least 1 meter could be a good visual indicator
+<<<<<<< HEAD
+=======
+
+# --- additional params folded in from p31.param full dump ---
+FLTMODE_GCSBLOCK,0  # from p31.param full dump, not in original template
+TKOFF_OPTIONS,0  # from p31.param full dump, not in original template
+TKOFF_THR_MIN,80  # from p31.param full dump, not in original template
+>>>>>>> bf9460d (updated params)

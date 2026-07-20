@@ -64,3 +64,64 @@ SERVO4_MAX,2000
 SERVO4_MIN,1000
 SERVO4_REVERSED,0
 SERVO4_TRIM,1100
+<<<<<<< HEAD
+=======
+
+# --- additional params folded in from p31.param full dump ---
+BRD_HEAT_I,0.07  # from p31.param full dump, not in original template
+BRD_HEAT_IMAX,70  # from p31.param full dump, not in original template
+BRD_HEAT_LOWMGN,5  # from p31.param full dump, not in original template
+BRD_HEAT_P,50  # from p31.param full dump, not in original template
+BRD_IO_DSHOT,0  # from p31.param full dump, not in original template
+BRD_IO_ENABLE,1  # from p31.param full dump, not in original template
+BRD_PWM_VOLT_SEL,0  # from p31.param full dump, not in original template
+BRD_SBUS_OUT,0  # from p31.param full dump, not in original template
+BRD_SD_FENCE,0  # from p31.param full dump, not in original template
+BRD_SD_MISSION,0  # from p31.param full dump, not in original template
+BRD_SER1_RTSCTS,2  # from p31.param full dump, not in original template
+BRD_TYPE,3  # from p31.param full dump, not in original template
+BRD_VBUS_MIN,4.3  # from p31.param full dump, not in original template
+BRD_VSERVO_MIN,0  # from p31.param full dump, not in original template
+CAN_D1_PROTOCOL,1  # from p31.param full dump, not in original template
+CAN_D1_PROTOCOL2,0  # from p31.param full dump, not in original template
+CAN_D1_UC_ESC_BM,0  # from p31.param full dump, not in original template
+CAN_D1_UC_ESC_OF,0  # from p31.param full dump, not in original template
+CAN_D1_UC_ESC_RV,0  # from p31.param full dump, not in original template
+CAN_D1_UC_NODE,10  # from p31.param full dump, not in original template
+CAN_D1_UC_NTF_RT,20  # from p31.param full dump, not in original template
+CAN_D1_UC_OPTION,0  # from p31.param full dump, not in original template
+CAN_D1_UC_POOL,16384  # from p31.param full dump, not in original template
+CAN_D1_UC_RLY_RT,0  # from p31.param full dump, not in original template
+CAN_D1_UC_SER_EN,0  # from p31.param full dump, not in original template
+CAN_D1_UC_SRV_BM,0  # from p31.param full dump, not in original template
+CAN_D1_UC_SRV_RT,50  # from p31.param full dump, not in original template
+CAN_D2_PROTOCOL,1  # from p31.param full dump, not in original template
+CAN_D2_PROTOCOL2,0  # from p31.param full dump, not in original template
+CAN_LOGLEVEL,0  # from p31.param full dump, not in original template
+CAN_P1_BITRATE,1000000  # from p31.param full dump, not in original template
+CAN_P1_DRIVER,1  # from p31.param full dump, not in original template
+CAN_P1_FDBITRATE,8  # from p31.param full dump, not in original template
+CAN_P1_OPTIONS,0  # from p31.param full dump, not in original template
+CAN_P2_BITRATE,1000000  # from p31.param full dump, not in original template
+CAN_P2_DRIVER,1  # from p31.param full dump, not in original template
+CAN_P2_FDBITRATE,8  # from p31.param full dump, not in original template
+CAN_P2_OPTIONS,0  # from p31.param full dump, not in original template
+CAN_SLCAN_CPORT,0  # from p31.param full dump, not in original template
+CAN_SLCAN_SDELAY,1  # from p31.param full dump, not in original template
+CAN_SLCAN_SERNUM,-1  # from p31.param full dump, not in original template
+CAN_SLCAN_TIMOUT,0  # from p31.param full dump, not in original template
+SCR_DEBUG_OPTS,0  # from p31.param full dump, not in original template
+SCR_DIR_DISABLE,0  # from p31.param full dump, not in original template
+SCR_HEAP_SIZE,204800  # from p31.param full dump, not in original template
+SCR_LD_CHECKSUM,-1  # from p31.param full dump, not in original template
+SCR_RUN_CHECKSUM,-1  # from p31.param full dump, not in original template
+SCR_SDEV_EN,0  # from p31.param full dump, not in original template
+SCR_THD_PRIORITY,0  # from p31.param full dump, not in original template
+SCR_USER1,5  # from p31.param full dump, not in original template
+SCR_USER2,0  # from p31.param full dump, not in original template
+SCR_USER3,0  # from p31.param full dump, not in original template
+SCR_USER4,0  # from p31.param full dump, not in original template
+SCR_USER5,0  # from p31.param full dump, not in original template
+SCR_USER6,0  # from p31.param full dump, not in original template
+SCR_VM_I_COUNT,10000  # from p31.param full dump, not in original template
+>>>>>>> bf9460d (updated params)

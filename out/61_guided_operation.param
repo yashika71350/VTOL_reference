@@ -2,3 +2,12 @@ FS_GCS_ENABLE,0
 RALLY_INCL_HOME,0
 RALLY_TOTAL,0
 SYSID_MYGCS,22
+<<<<<<< HEAD
+=======
+
+# --- additional params folded in from p31.param full dump ---
+GUIDED_D_FF,0  # from p31.param full dump, not in original template
+GUIDED_NEF,0  # from p31.param full dump, not in original template
+GUIDED_NTF,0  # from p31.param full dump, not in original template
+GUIDED_PDMX,0  # from p31.param full dump, not in original template
+>>>>>>> bf9460d (updated params)

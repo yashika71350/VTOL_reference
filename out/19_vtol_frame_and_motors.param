@@ -4,3 +4,17 @@ Q_FRAME_TYPE,11  # SET IN COMPONENT EDITOR: meaning depends on Q_FRAME_CLASS, e.
 # SERVOx_FUNCTION assignments for the VTOL lift motors depend on Q_FRAME_CLASS/Q_FRAME_TYPE and are normally
 # auto-populated by Mission Planner's Motor Test / Quick Setup once the frame class+type above are correct.
 # Verify SERVOx_FUNCTION values (33=motor1 ... 44=motor12) against your physical motor layout before first spin-up.
+<<<<<<< HEAD
+=======
+
+# --- additional params folded in from p31.param full dump ---
+SERVO_32_ENABLE,0  # from p31.param full dump, not in original template
+SERVO_FTW_MASK,0  # from p31.param full dump, not in original template
+SERVO_FTW_POLES,14  # from p31.param full dump, not in original template
+SERVO_FTW_RVMASK,0  # from p31.param full dump, not in original template
+SERVO_RC_FS_MSK,0  # from p31.param full dump, not in original template
+SERVO_ROB_POSMAX,4095  # from p31.param full dump, not in original template
+SERVO_ROB_POSMIN,0  # from p31.param full dump, not in original template
+SERVO_VOLZ_MASK,0  # from p31.param full dump, not in original template
+SERVO_VOLZ_RANGE,200  # from p31.param full dump, not in original template
+>>>>>>> bf9460d (updated params)

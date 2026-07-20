@@ -1,3 +1,28 @@
 BRD_SER2_RTSCTS,2
 SERIAL4_BAUD,38
 SERIAL4_PROTOCOL,5
+<<<<<<< HEAD
+=======
+
+# --- additional params folded in from p31.param full dump ---
+SR5_ADSB,5  # from p31.param full dump, not in original template
+SR5_EXT_STAT,1  # from p31.param full dump, not in original template
+SR5_EXTRA1,1  # from p31.param full dump, not in original template
+SR5_EXTRA2,1  # from p31.param full dump, not in original template
+SR5_EXTRA3,1  # from p31.param full dump, not in original template
+SR5_PARAMS,10  # from p31.param full dump, not in original template
+SR5_POSITION,1  # from p31.param full dump, not in original template
+SR5_RAW_CTRL,1  # from p31.param full dump, not in original template
+SR5_RAW_SENS,1  # from p31.param full dump, not in original template
+SR5_RC_CHAN,1  # from p31.param full dump, not in original template
+SR6_ADSB,5  # from p31.param full dump, not in original template
+SR6_EXT_STAT,1  # from p31.param full dump, not in original template
+SR6_EXTRA1,1  # from p31.param full dump, not in original template
+SR6_EXTRA2,1  # from p31.param full dump, not in original template
+SR6_EXTRA3,1  # from p31.param full dump, not in original template
+SR6_PARAMS,10  # from p31.param full dump, not in original template
+SR6_POSITION,1  # from p31.param full dump, not in original template
+SR6_RAW_CTRL,1  # from p31.param full dump, not in original template
+SR6_RAW_SENS,1  # from p31.param full dump, not in original template
+SR6_RC_CHAN,1  # from p31.param full dump, not in original template
+>>>>>>> bf9460d (updated params)

@@ -4,3 +4,9 @@ INS_POS1_X,0.38
 INS_POS1_Y,0
 SCHED_LOOP_RATE,400
 SCR_ENABLE,1  # Use lua scripting for VTOL-Quicktune, MagFit automation and wind speed estimation automation
+<<<<<<< HEAD
+=======
+
+# --- additional params folded in from p31.param full dump ---
+AIRSPEED_STALL,0  # from p31.param full dump, not in original template
+>>>>>>> bf9460d (updated params)
